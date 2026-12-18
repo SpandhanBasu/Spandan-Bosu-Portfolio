@@ -1,0 +1,92 @@
+{
+  "profile": {
+    "name": "Spandhan Basu",
+    "headline": "Civil Engineering Undergraduate | GIS & Remote Sensing",
+    "eyebrow": "CIVIL ENGINEERING · GIS · REMOTE SENSING ",
+    "university": "Rajshahi University of Engineering & Technology (RUET)",
+    "designation": "Civil Engineering Undergraduate  GIS & Geospatial Technology |",
+    "intro": "I am a Civil Engineering undergraduate at Rajshahi University of Engineering & Technology (RUET), with a strong interest in Geographic Information Systems (GIS), Remote Sensing and Geospatial Analysis.\n\nMy academic interests include land-use and land-cover mapping, environmental monitoring, flood-risk assessment and the application of geospatial technologies to real-world problems.\n\nThrough academic learning, research and practical projects, I aim to develop my technical skills and contribute to sustainable development through engineering and geospatial science.",
+    "skills": [
+      "ArcGIS QGIS Remote Sensing Geospatial Analysis AutoCAD Microsoft Excel Microsoft PowerPoint Microsoft Word"
+    ],
+    "email": "spandhanbasu@gmail.com",
+    "location": "Tangail, Bangladesh",
+    "contactText": "For academic collaboration, research discussions, project opportunities and professional inquiries, feel free to get in touch.",
+    "quote": "A little curiosity. Endless possibilities.",
+    "cover": "/assets/uploads/IMG_2940.jpeg",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/SpandhanBasu"
+      }
+    ]
+  },
+  "education": [
+    {
+      "period": "2023–2029 (Expected)",
+      "degree": "B.Sc. in Civil Engineering",
+      "institution": "Rajshahi University of Engineering & Technology (RUET), Rajshahi, Bangladesh",
+      "details": "Undergraduate studies in Civil Engineering with academic interests in GIS, Remote Sensing, Geospatial Analysis and Environmental Applications.",
+      "result": "Current CGPA: Above 3.00",
+      "current": true
+    }
+  ],
+  "skillGroups": [
+    {
+      "group": "GIS & Geospatial Technology",
+      "skills": [
+        {
+          "name": "ArcGIS",
+          "level": "Advanced"
+        },
+        {
+          "name": "QGIS",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    {
+      "group": "Engineering Design",
+      "skills": [
+        {
+          "name": "AutoCAD",
+          "level": "Beginner"
+        }
+      ]
+    },
+    {
+      "group": "Productivity & Data",
+      "skills": [
+        {
+          "name": "Microsoft Excel",
+          "level": "Intermediate"
+        },
+        {
+          "name": "Microsoft PowerPoint",
+          "level": "Intermediate"
+        },
+        {
+          "name": "Microsoft Word",
+          "level": "Intermediate"
+        }
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "name": "Bengali",
+      "level": "Native"
+    },
+    {
+      "name": "English ",
+      "level": "Intermediate "
+    },
+    {
+      "name": "Hindi",
+      "level": "Intermediate "
+    }
+  ],
+  "courses": [
+    "GIS and Remote Sensing ArcGIS Python and Data Analysis"
+  ]
+}
